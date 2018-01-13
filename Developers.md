@@ -25,8 +25,6 @@ This event is recommended for plugins who want to get the outcome.
 
 This is the listener class.
 
-`public class MegaChatListener {
-    
     public void onPostProcessMsgEvent(PostProcessMessageEvent event){
         Bukkit.getLogger().info("A message was processed and sent.");
     }
@@ -34,11 +32,8 @@ This is the listener class.
     public void onPreProcessMsgEvent(PreProcessMessageEvent event){
         Bukkit.getLogger().info("A message is going to be processed.");
     }
-}`
 
 This should be the class where you register your events. This can be your main class or any other class.
-
-`public class YourMainClass {
 
     private MegaChatListener ourApiListener = new MegaChatListener();
 
@@ -49,6 +44,5 @@ This should be the class where you register your events. This can be your main c
     public void onDisable(){
         MegaChat.getApi().unregisterEvents(ourApiListener);
     }
-}`
 
 If you have any issues or just need support then make sure to go to my discord.
