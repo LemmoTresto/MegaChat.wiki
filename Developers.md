@@ -25,10 +25,12 @@ This event is recommended for plugins who want to get the outcome.
 
 This is the listener class.
 
+    @MegaChatEventHandler(priority = MegaChatEventPriority.NORMAL)
     public void onPostProcessMsgEvent(PostProcessMessageEvent event){
         Bukkit.getLogger().info("A message was processed and sent.");
     }
 
+    @MegaChatEventHandler(priority = MegaChatEventPriority.NORMAL)
     public void onPreProcessMsgEvent(PreProcessMessageEvent event){
         Bukkit.getLogger().info("A message is going to be processed.");
     }
